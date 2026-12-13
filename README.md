@@ -119,7 +119,25 @@ marksman/
 ### Windows 1-Click Launch
 Double-click `run_frontend.bat` from the project root. If running for the first time, this script configures the virtual environment, installs dependencies from `backend/requirements.txt`, and launches the application.
 
-### Manual Command-Line Launch
+### Manual Run (Existing Environment)
+If `.venv` already exists, you do not need to create a new virtual environment—just activate it and run Streamlit:
+```bash
+# 1. Open project root directory
+cd "anu project"
+
+# 2. Activate existing virtual environment
+# On Windows:
+.venv\Scripts\activate
+# On Linux / macOS:
+source .venv/bin/activate
+
+# 3. Launch the Streamlit dashboard
+streamlit run frontend\app.py
+```
+
+*(On Windows, you can also run it directly in one command without activating: `.venv\Scripts\python.exe -m streamlit run frontend\app.py`)*
+
+### First-Time Manual Setup (If `.venv` Does Not Exist)
 ```bash
 # 1. Clone repository (or open project root directory)
 cd "anu project"
@@ -131,7 +149,7 @@ python -m venv .venv
 # On Windows:
 .venv\Scripts\activate
 # On Linux / macOS:
-# source .venv/bin/activate
+source .venv/bin/activate
 
 # 4. Install dependencies
 pip install -r backend\requirements.txt
