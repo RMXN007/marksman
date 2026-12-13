@@ -131,7 +131,7 @@ python -m venv .venv
 # On Windows:
 .venv\Scripts\activate
 # On Linux / macOS:
-# source .venv/bin/activate
+source .venv/bin/activate
 
 # 4. Install dependencies
 pip install -r backend\requirements.txt
